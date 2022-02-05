@@ -29,8 +29,8 @@ Spring Data 支持的持久层技术非常多，以下是几个常见的：
 
 主要模块的详细笔记如下：
 
-- [Spring Data JPA](/wiki/Spring-Data-JPA)
-- [Spring Data Redis](/wiki/Spring-Data-Redis)
+- [Spring Data JPA](https://github.com/MooNkirA/spring-data-note/wiki/Spring-Data-JPA)
+- [Spring Data Redis](https://github.com/MooNkirA/spring-data-note/wiki/Spring-Data-Redis)
 
 ## 4. SpringData 扩展内容
 
